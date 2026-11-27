@@ -763,6 +763,9 @@ label[for] {
 .site-footer__heart {
   color: var(--accent-strong);
 }
+.site-footer__by {
+  color: inherit;
+}
 .noscript {
   position: relative;
   z-index: 2;
